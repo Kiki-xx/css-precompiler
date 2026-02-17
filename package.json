@@ -1,0 +1,19 @@
+{
+  "name": "css-precompiler",
+  "version": "1.0.0",
+  "main": "index.js",
+ "scripts": {
+  "sass": "sass --watch assets/scss:assets/css",
+  "serve": "lite-server",
+  "dev": "concurrently \"npm run sass\" \"npm run serve\""
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "lite-server": "^2.6.1",
+    "sass": "^1.97.3"
+  }
+}
